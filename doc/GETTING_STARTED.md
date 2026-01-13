@@ -156,9 +156,17 @@ Add interactive components using shortcode syntax:
 
 See [Components Guide](COMPONENTS.md) for all available components.
 
-## Building Your Site
+## Two Ways to Build Your Site
 
-### Basic Build
+You can build and manage your site using two primary methods:
+1.  **Command-Line Interface (CLI)**: Ideal for automation and integration with scripts.
+2.  **Graphical User Interface (GUI)**: A user-friendly control panel for easy management.
+
+### Method 1: Using the Command-Line
+
+This is the traditional method, perfect for developers comfortable with the terminal.
+
+#### Basic Build
 
 Generate your site with default settings:
 ```bash
@@ -194,6 +202,30 @@ Combine multiple options:
 ```bash
 python build.py --template techblog --output blog --config blog-config.yaml
 ```
+
+### Method 2: Using the Graphical Control Panel (Recommended for Beginners)
+
+MarkSite includes a powerful, web-based control panel that allows you to manage your entire site from your browser.
+
+#### Step 1: Start the Server
+
+Run the following command in your terminal:
+```bash
+uvicorn server:app --host 0.0.0.0 --port 8000
+```
+This will start the local web server.
+
+#### Step 2: Open the Control Panel
+
+Open your web browser and navigate to:
+`http://localhost:8000`
+
+You will see the control panel, which provides:
+- A full editor for all settings in `config.yaml`.
+- A "Build Site" button to generate your website.
+- A live preview of your site.
+
+See the full [Control Panel Guide](CONTROL_PANEL.md) for more details.
 
 ## Local Development
 

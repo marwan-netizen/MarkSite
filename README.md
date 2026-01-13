@@ -59,6 +59,13 @@ MarkSite is a high-performance static site generator that converts Markdown cont
 
 ## Features
 
+### ✨ New: Web-Based Control Panel
+- **Graphical Interface**: Manage your entire site from a user-friendly web UI.
+- **Live Editor**: Edit your `config.yaml` with real-time updates.
+- **One-Click Build**: Generate your site by clicking a button.
+- **Instant Preview**: See your changes reflected instantly in a preview pane.
+- See the [Control Panel Guide](doc/CONTROL_PANEL.md) for more details.
+
 ### 🚀 Core Features
 - **Recursive Markdown Processing** - Automatically scans and processes all `.md` files in nested directories
 - **Advanced Markdown Rendering** - Full CommonMark support with syntax highlighting via Pygments
